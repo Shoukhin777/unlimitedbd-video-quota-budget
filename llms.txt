@@ -1,0 +1,9 @@
+# UnlimitedBD Video Quota Budget
+
+> Plan a bounded queue of publication operations against an operator-supplied quota ledger, reserving capacity for reconciliation.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Uses supplied costs and quota values, not live provider defaults. Does not reserve real quota or execute calls. A local plan is not provider permission.

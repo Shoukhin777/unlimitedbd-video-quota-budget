@@ -1,0 +1,19 @@
+{
+  "limit": 100,
+  "used": 20,
+  "reserve": 15,
+  "operations": [
+    {
+      "id": "check",
+      "cost": 5
+    },
+    {
+      "id": "upload",
+      "cost": 50
+    },
+    {
+      "id": "extra",
+      "cost": 20
+    }
+  ]
+}
